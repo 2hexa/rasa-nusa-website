@@ -10,7 +10,7 @@ import {
   X,
   Users,
 } from "lucide-react";
-import "./App.css";
+
 
 const WHATSAPP = "6281234567890";
 
@@ -447,7 +447,7 @@ function App() {
             </span>
           </div>
 
-          <a
+                   <a
             href={`https://wa.me/${WHATSAPP}`}
             target="_blank"
             rel="noopener noreferrer"
@@ -457,20 +457,6 @@ function App() {
           </a>
         </section>
       </main>
-
-      <footer className="footer">
-        <a href="#home" className="brand">
-          RASA<span>NUSA</span><i>.</i>
-        </a>
-
-        <p>© 2026 RASA NUSA. Demo website.</p>
-
-        <div className="footer-links">
-          <a href="#story">Tentang</a>
-          <a href="#menu">Menu</a>
-          <a href="#contact">Kontak</a>
-        </div>
-      </footer>
     </div>
   );
 }
